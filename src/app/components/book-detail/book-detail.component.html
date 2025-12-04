@@ -1,0 +1,20 @@
+<div class="book-detail-container" *ngIf="book; else loading">
+    <a routerLink="/books" class="back-link">← Back to List</a>
+
+    <div class="detail-card">
+        <h1>{{ book.title }}</h1>
+        <div class="meta">
+            <span class="author">By <strong>{{ book.author }}</strong></span>
+            <span class="date">Published: {{ book.publishedDate | date:'longDate' }}</span>
+        </div>
+
+        <div class="description">
+            <h3>Description</h3>
+            <p>{{ book.description }}</p>
+        </div>
+    </div>
+</div>
+
+<ng-template #loading>
+    <div class="loading">Loading book details...</div>
+</ng-template>

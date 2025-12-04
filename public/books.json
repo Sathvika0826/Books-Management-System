@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "publishedDate": "1925-04-10",
+        "description": "A novel set in the Jazz Age that explores themes of wealth and the American Dream."
+    },
+    {
+        "id": 2,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "publishedDate": "1960-07-11",
+        "description": "A novel about the serious issues of rape and racial inequality."
+    },
+    {
+        "id": 3,
+        "title": "1984",
+        "author": "George Orwell",
+        "publishedDate": "1949-06-08",
+        "description": "A dystopian social science fiction novel and cautionary tale."
+    }
+]

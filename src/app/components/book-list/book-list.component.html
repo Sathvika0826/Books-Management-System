@@ -1,0 +1,11 @@
+<div class="book-list-container">
+    <div class="header">
+        <h2>Book List</h2>
+        <a routerLink="/add-book" class="add-btn">Add New Book</a>
+    </div>
+
+    <div class="list">
+        <app-book-item *ngFor="let book of books" [book]="book" (delete)="onDeleteBook($event)">
+        </app-book-item>
+    </div>
+</div>

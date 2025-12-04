@@ -1,0 +1,74 @@
+.book-item {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #eee;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .book-info {
+    h3 {
+      margin: 0 0 5px 0;
+      color: #333;
+      font-size: 1.2rem;
+    }
+
+    .author {
+      margin: 0;
+      color: #666;
+      font-size: 0.9rem;
+      font-style: italic;
+    }
+  }
+
+  .book-actions {
+    display: flex;
+    gap: 10px;
+
+    button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background-color 0.2s;
+      font-size: 0.9rem;
+
+      &.btn-view {
+        background-color: #e3f2fd;
+        color: #1976d2;
+
+        &:hover {
+          background-color: #bbdefb;
+        }
+      }
+
+      &.btn-edit {
+        background-color: #fff3e0;
+        color: #f57c00;
+
+        &:hover {
+          background-color: #ffe0b2;
+        }
+      }
+
+      &.btn-delete {
+        background-color: #ffebee;
+        color: #d32f2f;
+
+        &:hover {
+          background-color: #ffcdd2;
+        }
+      }
+    }
+  }
+}
